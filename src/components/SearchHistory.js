@@ -54,10 +54,7 @@ const SearchHistory = ({onSelectHistory}) => {
     <Card style={styles.container}>
       <View style={styles.header}>
         <Text style={styles.headerText}>Recent Searches</Text>
-        <Button
-          size="small"
-          type="ghost"
-          onPress={handleClearHistory}>
+        <Button size="small" type="ghost" onPress={handleClearHistory}>
           Clear
         </Button>
       </View>

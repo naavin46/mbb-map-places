@@ -1,11 +1,6 @@
 import React from 'react';
 import {FlatList, StyleSheet, View} from 'react-native';
-import {
-  List,
-  Text,
-  Card,
-  ActivityIndicator,
-} from '@ant-design/react-native';
+import {List, Text, Card, ActivityIndicator} from '@ant-design/react-native';
 import {IconOutline} from '@ant-design/icons-react-native';
 
 const SearchResults = ({suggestions, loading, onSelectPlace}) => {

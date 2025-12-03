@@ -1,5 +1,5 @@
-import { configureStore } from '@reduxjs/toolkit';
-import { placesReducer } from '../reducers';
+import {configureStore} from '@reduxjs/toolkit';
+import {placesReducer} from '../reducers';
 
 const store = configureStore({
   reducer: {
